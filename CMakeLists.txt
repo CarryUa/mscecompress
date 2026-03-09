@@ -5,12 +5,12 @@ add_library(${PROJECT_NAME} SHARED
             src/dummy.cpp
             src/binary_tree.hpp
             src/iCompressor.hpp
-            src/huffman.hpp)
+            src/huffman.cpp)
 
 add_executable(run
             src/dummy.cpp
             src/binary_tree.hpp
             src/iCompressor.hpp
-            src/huffman.hpp)
+            src/huffman.cpp)
 
 target_include_directories(${PROJECT_NAME} PRIVATE src)

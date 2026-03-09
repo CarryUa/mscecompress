@@ -1,5 +1,5 @@
 #include "binary_tree.hpp"
-#include "huffman.hpp"
+#include "huffman.h"
 #include "iCompressor.hpp"
 
 #include <iostream>
